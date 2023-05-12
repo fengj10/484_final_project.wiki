@@ -22,3 +22,7 @@ The Circuit diagram for this project is shown below:
 A demo video of the synthesizer which shown all the function of it:
 https://youtu.be/LXPgxdbaGKE
 
+## Limitations and Future Improvements:
+The synthesizer exhibits several limitations and potential areas for future improvements. The current version of the synthesizer is limited in terms of the available melodies, as it only supports two pre-programmed rhythms. The button sharing mechanism, necessitated by the limited number of pins on the Arduino Uno board, can be confusing for users, as they need to remember specific button for different functions.Furthermore, the sound quality produced by the buzzer may not be optimal. Another potential future improvement is the addition of recording functionality to enable users to save their compositions.
+##Conclusion
+In conclusion, the Arduino-based synthesizer project successfully achieved its objectives of playing melodies and enabling a keyboard mode. Future improvements should focus on expanding the melody selection, addressing button sharing, improving sound quality, and adding recording functionality.
