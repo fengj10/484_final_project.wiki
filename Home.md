@@ -4,6 +4,8 @@ In this project, I have constructed a synthesizer using the Arduino Uno board, a
 ## Functionalities
 The synthesizer has been designed with two primary functions: playing pre-programmed melodies and enabling a keyboard mode for playing individual notes. However, due to the limited number of pins on the Arduino Uno board, the buttons used for selecting melodies and activating the keyboard mode are shared. To avoid any confusion, an LED light has been integrated as an indicator. When the LED light is lit, it signifies that the keyboard mode is active, allowing users to freely press the keys to produce different notes. To exit the keyboard mode, a reset button has been incorporated. By pressing the reset button, the LED light will turn off, returning the synthesizer to the melody selection mode. Additionally, an LCD display has been included to provide a clear visual representation of the chosen mode.
 
+## Instructions for use
+There are a total of six buttons available for users. The leftmost button serves as the exit button for the keyboard mode. On the right side, there are five buttons. The first two buttons are used for selecting rhythm1 and rhythm2 in non-keyboard mode. The third button is the selection button to enter the keyboard mode. Whenever you press the select button, the LCD will display the currently selected mode. To prevent accidental touches, simply pressing the select button is not sufficient. The user also needs to press the fourth button, the OK button, in order to confirm the melody selection or enter the keyboard mode.
 ## Components Required:
 * Arduino Uno board
 * Buttons
