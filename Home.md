@@ -6,7 +6,7 @@ The synthesizer has been designed with two primary functions: playing pre-progra
 
 ## Instructions for use
 There are a total of six buttons available for users. The leftmost button serves as the exit button for the keyboard mode. On the right side, there are five buttons. The first two buttons are used for selecting rhythm1 and rhythm2 in non-keyboard mode. The third button is the selection button to enter the keyboard mode. Whenever you press the select button, the LCD will display the currently selected mode. To prevent accidental touches, simply pressing the select button is not sufficient. The user also needs to press the fourth button, the OK button, in order to confirm the melody selection or enter the keyboard mode.
-![image](https://github.com/fengj10/484_final_project/assets/120220095/3edc2f01-b1b3-41ab-b51b-8b6085452dc8)
+![image](https://github.com/fengj10/484_final_project/assets/120220095/486927f2-4906-4c97-9496-07c21e095a22)
 
 
 ## Components Required:
