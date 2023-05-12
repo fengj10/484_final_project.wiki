@@ -15,5 +15,7 @@ The Circuit diagram for this project is shown below:
 ## Picture of the prototype
 ![IMG_0857](https://github.com/fengj10/484_final_project/assets/120220095/9ad04986-6e28-415b-a7ec-aba4221c4581)
 
-
+## Demo video:
+A demo video of the synthesizer which shown all the function of it:
+https://youtu.be/LXPgxdbaGKE
 
