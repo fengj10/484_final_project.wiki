@@ -1,6 +1,8 @@
 # Project report: Synthesizer Based on Ardunio Uno 
 ## Introduction:
 In this project, I have constructed a synthesizer using the Arduino Uno board, along with buttons, a buzzer, and an LED light. The synthesizer possesses the capability to play two pre-programmed rhythms and incorporates a function that enables it to produce a specific note upon pressing a button.
+## Functionalities
+The synthesizer is designed with two main functionalities: playing pre-programmed melodies and enabling a keyboard mode for playing individual notes. Due to limited pins on the Arduino Uno board, the buttons for selecting melodies and activating the keyboard mode are shared. To avoid confusion, an LED light has been incorporated as an indicator light. When the LED light is illuminated, it indicates that the keyboard mode is activated, allowing users to freely press the keys to play different notes. To exit the keyboard mode, a reset button has been included. Pressing the reset button will turn off the LED light, returning the synthesizer to melody selection mode.
 ## Components Required:
 * Arduino Uno board
 * Buttons
