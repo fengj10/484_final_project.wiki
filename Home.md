@@ -12,4 +12,8 @@ In this project, I have constructed a synthesizer using the Arduino Uno board, a
 The Circuit diagram for this project is shown below:
 ![image](https://github.com/fengj10/484_final_project/assets/120220095/4de77a1f-8eb2-4539-b3ab-ef4c378a5426)
 
+## Picture of the prototype
+![IMG_0857](https://github.com/fengj10/484_final_project/assets/120220095/9ad04986-6e28-415b-a7ec-aba4221c4581)
+
+
 
